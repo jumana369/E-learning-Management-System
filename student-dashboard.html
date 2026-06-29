@@ -1,0 +1,220 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | EduLearn</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <h3 class="text-center mb-4">
+                EduLearn
+            </h3>
+
+            <a href="student-dashboard.html">
+                🏠 Dashboard
+            </a>
+
+            <a href="materials.html">
+                📚 Study Materials
+            </a>
+
+            <a href="assignments.html">
+                📝 Assignments
+            </a>
+
+            <a href="quizzes.html">
+                📋 Quizzes
+            </a>
+
+            <a href="results.html">
+                📊 Results
+            </a>
+
+            <a href="index.html">
+                🚪 Logout
+            </a>
+
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+
+            <!-- Header -->
+            <div class="dashboard-header">
+
+                <div>
+                    <h2>Welcome, Jumana 👋</h2>
+                    <p>Continue your learning journey.</p>
+                </div>
+
+            </div>
+
+            <!-- Statistics -->
+            <div class="row g-4 mt-3">
+
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <h3>8</h3>
+                        <p>Enrolled Courses</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <h3>12</h3>
+                        <p>Assignments</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <h3>5</h3>
+                        <p>Quizzes</p>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="stat-card">
+                        <h3>87%</h3>
+                        <p>Progress</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- My Courses -->
+            <h3 class="mt-5 mb-4">
+                My Courses
+            </h3>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="card dashboard-course-card">
+
+                        <div class="card-body">
+
+                            <h5>Web Development</h5>
+
+                            <p>
+                                HTML, CSS, JavaScript & Bootstrap
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Continue
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card dashboard-course-card">
+
+                        <div class="card-body">
+
+                            <h5>Python Programming</h5>
+
+                            <p>
+                                Learn Python from Beginner to Advanced
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Continue
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card dashboard-course-card">
+
+                        <div class="card-body">
+
+                            <h5>Database Systems</h5>
+
+                            <p>
+                                SQL, MySQL and Database Design
+                            </p>
+
+                            <button class="btn btn-primary">
+                                Continue
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Recent Activities -->
+            <h3 class="mt-5 mb-3">
+                Recent Activities
+            </h3>
+
+            <div class="card shadow-sm">
+
+                <div class="card-body">
+
+                    <ul class="list-group">
+
+                        <li class="list-group-item">
+                            Assignment 3 submitted successfully.
+                        </li>
+
+                        <li class="list-group-item">
+                            Quiz 2 score: 18/20
+                        </li>
+
+                        <li class="list-group-item">
+                            New material uploaded in Web Development.
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <script>
+    const links = document.querySelectorAll(".sidebar a");
+    const currentPage = window.location.pathname.split("/").pop();
+
+    links.forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+            link.classList.add("active");
+        }
+    });
+    </script>
+</body>
+
+</html>
+
